@@ -1,1 +1,0 @@
-<Thoughts are being processsed>
